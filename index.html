@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Living ASCII portrait</title>
+<meta name="claude:search" content="An animated ASCII art portrait of two people, a man with glasses and a woman with long hair and earrings, in silver characters on black. Characters fall into place, the camera moves in on the faces, hair sways, eyes blink and follow the cursor, and a click sends out a ripple.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="wallpaper" role="img" aria-label="Animated ASCII portrait of two people"></canvas>
+<p id="message" hidden>This portrait needs WebGL, which is turned off in this browser.</p>
+<div id="controls">
+  <button id="view" type="button">Full view</button>
+  <button id="replay" type="button">Replay</button>
+</div>
+<script src="portrait-data.js"></script>
+<script src="wallpaper.js"></script>
+</body>
+</html>
